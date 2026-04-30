@@ -1,0 +1,50 @@
+{
+  "name": "cartilla-rutina-app",
+  "version": "1.0.0",
+  "description": "App generador de rutinas Bunker Xtreme",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "5.7.0",
+    "@capacitor/app": "5.7.0",
+    "@capacitor/cli": "5.7.0",
+    "@capacitor/core": "5.7.0",
+    "@capacitor/filesystem": "5.7.0",
+    "@capacitor/share": "^5.7.0",
+    "html2canvas": "1.4.1",
+    "jspdf": "2.5.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "cap": "capacitor",
+    "cap:add": "capacitor add android",
+    "cap:open": "capacitor open android",
+    "cap:sync": "capacitor sync android",
+    "cap:build": "capacitor build android"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0"
+  }
+}
